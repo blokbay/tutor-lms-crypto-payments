@@ -158,6 +158,7 @@ class Blokbay_Tutor_Payment extends \Ollyo\PaymentHub\Core\Payment\BasePayment {
 		if ( '' !== $pk && ! hash_equals( $pk, $ev['account'] ) ) {
 			wp_send_json( array( 'error' => 'other account' ), 400 );
 		}
+		Blokbay_Tutor_Connect::webhook_seen();
 		$p = $ev['payment'];
 		if ( 'payment.paid' !== $ev['type'] || empty( $p['id'] ) || empty( $p['reference'] ) || ! preg_match( '/^tutor-(\d{1,18})$/', $p['reference'], $m ) ) {
 			return new \stdClass(); // Ping, expired payment, or a payment of another plugin on the same Blokbay account.

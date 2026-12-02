@@ -21,6 +21,7 @@ class Blokbay_Tutor_Plugin {
 	const META_PAY  = 'blokbay_payment_id';
 	const META_TRY  = 'blokbay_attempts';
 	const FEE_RATIO = 0.01;
+	const PAGE      = 'blokbay-tutor';
 
 	/**
 	 * Hooks, only when the e-commerce of Tutor LMS (3.0 or later) is available.
@@ -37,6 +38,109 @@ class Blokbay_Tutor_Plugin {
 		add_filter( 'tutor_payment_method_labels', array( __CLASS__, 'label' ) );
 		add_action( 'init', array( __CLASS__, 'listen' ), 30 );
 		add_filter( 'allowed_redirect_hosts', array( __CLASS__, 'allowed_hosts' ) );
+		add_action( 'init', array( __CLASS__, 'connect_init' ), 2 );
+		add_action( 'admin_menu', array( __CLASS__, 'menu' ) );
+	}
+
+	/**
+	 * One-click connection to Blokbay and status panel (page Settings > Crypto (Blokbay) for Tutor LMS).
+	 */
+	public static function connect_init() {
+		Blokbay_Tutor_Connect::init(
+			array(
+				'capability'   => 'manage_options',
+				'settings_url' => admin_url( 'options-general.php?page=' . self::PAGE ),
+				'webhook_url'  => self::webhook_url(),
+				'logo'         => plugins_url( 'assets/images/blokbay-badge-96.png', BLOKBAY_TUTOR_FILE ),
+				'get'          => array( __CLASS__, 'connection_settings' ),
+				'save'         => array( __CLASS__, 'save_connection' ),
+			)
+		);
+	}
+
+	/**
+	 * Address where Tutor LMS receives the webhooks of this payment method.
+	 *
+	 * @return string
+	 */
+	public static function webhook_url() {
+		return home_url( '/wp-json/tutor/v1/ecommerce-webhook/' . self::ID );
+	}
+
+	/**
+	 * Keys and API address for the one-click connection (Blokbay_Tutor_Connect).
+	 *
+	 * @return array
+	 */
+	public static function connection_settings() {
+		return array(
+			'secret_key'     => self::setting( 'secret_key' ),
+			'public_key'     => self::setting( 'public_key' ),
+			'webhook_secret' => self::setting( 'webhook_secret' ),
+			'base_url'       => self::base_url(),
+		);
+	}
+
+	/**
+	 * Saves the keys received from the one-click connection in the payment settings of Tutor LMS (where the keys of every payment
+	 * method live) and turns the method on. The other payment methods are not touched.
+	 *
+	 * @param array $keys secret_key, public_key, webhook_secret.
+	 */
+	public static function save_connection( array $keys ) {
+		$settings = \Tutor\Ecommerce\Settings::get_payment_settings();
+		$settings = is_array( $settings ) ? $settings : array();
+		$methods  = isset( $settings['payment_methods'] ) && is_array( $settings['payment_methods'] ) ? array_values( $settings['payment_methods'] ) : array();
+		$index    = null;
+		foreach ( $methods as $i => $method ) {
+			if ( isset( $method['name'] ) && self::ID === $method['name'] ) {
+				$index = $i;
+			}
+		}
+		if ( null === $index ) {
+			$own       = self::admin_gateway( array() );
+			$methods[] = $own[0];
+			$index     = count( $methods ) - 1;
+		}
+		$fields = array();
+		foreach ( array( 'secret_key', 'public_key', 'webhook_secret', 'webhook_url' ) as $name ) {
+			$fields[] = array(
+				'name'  => $name,
+				'value' => isset( $keys[ $name ] ) ? Blokbay_Tutor_API::clean_key( $keys[ $name ] ) : ( 'webhook_url' === $name ? '' : self::setting( $name ) ),
+			);
+		}
+		$methods[ $index ]['fields']    = $fields;
+		$methods[ $index ]['is_active'] = true;
+		$settings['payment_methods']    = $methods;
+		tutor_utils()->update_option( \Tutor\Ecommerce\OptionKeys::PAYMENT_SETTINGS, wp_json_encode( $settings ) );
+	}
+
+	/**
+	 * Adds the connection page under Settings.
+	 */
+	public static function menu() {
+		add_options_page(
+			__( 'Crypto (Blokbay) for Tutor LMS', 'blokbay-crypto-payment-gateway-for-tutor-lms' ),
+			__( 'Crypto (Blokbay) for Tutor LMS', 'blokbay-crypto-payment-gateway-for-tutor-lms' ),
+			'manage_options',
+			self::PAGE,
+			array( __CLASS__, 'render_page' )
+		);
+	}
+
+	/**
+	 * Connection page: status panel and one-click connection. The keys themselves stay in Tutor LMS > Settings > Monetization >
+	 * Payment Methods, where they can still be pasted by hand.
+	 */
+	public static function render_page() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+		echo '<div class="wrap"><h1>' . esc_html__( 'Crypto (Blokbay) for Tutor LMS', 'blokbay-crypto-payment-gateway-for-tutor-lms' ) . '</h1>';
+		$top = Blokbay_Tutor_Connect::settings_top( self::api() );
+		echo $top; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- HTML built and escaped piece by piece in Blokbay_Tutor_Connect (it contains form fields, which wp_kses_post would remove).
+		echo '<p><strong>' . esc_html( Blokbay_Tutor_Connect::advanced_title() ) . '</strong><br>' . esc_html( Blokbay_Tutor_Connect::advanced_note() ) . '</p>';
+		echo '<p><a class="button" href="' . esc_url( admin_url( 'admin.php?page=tutor_settings&tab_page=ecommerce_payment' ) ) . '">' . esc_html__( 'Open the payment methods of Tutor LMS', 'blokbay-crypto-payment-gateway-for-tutor-lms' ) . '</a></p></div>';
 	}
 
 	/**

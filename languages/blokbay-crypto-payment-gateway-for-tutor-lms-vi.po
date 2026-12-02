@@ -13,9 +13,204 @@ msgstr ""
 "X-Domain: blokbay-crypto-payment-gateway-for-tutor-lms\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: blokbay-crypto-payment-gateway-for-tutor-lms.php:47
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:48
 msgid "Settings"
 msgstr "Cài đặt"
+
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:49 includes/class-blokbay-tutor-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-tutor-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "Rất tiếc, bạn không được phép làm việc này."
+
+#: includes/class-blokbay-tutor-connect.php:430
+msgid "OK:"
+msgstr "Ổn:"
+
+#: includes/class-blokbay-tutor-connect.php:430
+msgid "To do:"
+msgstr "Cần làm:"
+
+#: includes/class-blokbay-tutor-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "Blokbay không chấp nhận khóa bí mật đã lưu (khóa đã bị thay hoặc nhập sai): không thể tạo thanh toán."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-tutor-connect.php:454 includes/class-blokbay-tutor-connect.php:482 includes/class-blokbay-tutor-connect.php:485 includes/class-blokbay-tutor-connect.php:569
+msgid "Connect again"
+msgstr "Kết nối lại"
+
+#: includes/class-blokbay-tutor-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "Hiện không thể liên lạc với Blokbay nên không hiển thị được trạng thái. Hãy tải lại trang này sau một phút."
+
+#: includes/class-blokbay-tutor-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "Đã kết nối: các khóa API hợp lệ."
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-tutor-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "Đã thiết lập ví: khách hàng của bạn có thể thanh toán bằng %s."
+
+#: includes/class-blokbay-tutor-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "Chưa có địa chỉ ví: khách hàng không thể thanh toán cho đến khi bạn thêm địa chỉ nhận tiền."
+
+#: includes/class-blokbay-tutor-connect.php:473
+msgid "Add your wallet"
+msgstr "Thêm ví của bạn"
+
+#: includes/class-blokbay-tutor-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "Thông báo thanh toán chưa được thiết lập: Blokbay không biết địa chỉ của trang web này, nên thanh toán chỉ được xác nhận khi khách hàng quay lại."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-tutor-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "Thông báo thanh toán được gửi tới một trang web khác (%s), không phải trang này."
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-tutor-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "Thông báo thanh toán hoạt động: sự kiện gần nhất nhận lúc %s."
+
+#: includes/class-blokbay-tutor-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "Chưa có thông báo thanh toán nào tới trang web này. Hãy gửi một sự kiện thử từ bảng điều khiển Blokbay rồi tải lại trang này."
+
+#: includes/class-blokbay-tutor-connect.php:490
+msgid "Send a test event"
+msgstr "Gửi sự kiện thử"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-tutor-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "Khoản thanh toán gần nhất đã nhận: %1$s %2$s vào %3$s."
+
+#: includes/class-blokbay-tutor-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "Chưa nhận được khoản thanh toán nào. Hãy thực hiện một khoản thanh toán thử thật 1 USD và xem nó về ví của bạn."
+
+#: includes/class-blokbay-tutor-connect.php:513
+msgid "Status"
+msgstr "Trạng thái"
+
+#: includes/class-blokbay-tutor-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "Thực hiện thanh toán thử 1 USD"
+
+#: includes/class-blokbay-tutor-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "Trang web của bạn đã kết nối với Blokbay: khóa và thông báo thanh toán đã được thiết lập."
+
+#: includes/class-blokbay-tutor-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "Thanh toán crypto đã bật và đi thẳng vào ví của bạn. Chúng tôi đã tạo tài khoản Blokbay cho bạn: hãy kiểm tra hộp thư để mở bảng điều khiển."
+
+#: includes/class-blokbay-tutor-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "Kết nối đã bị hủy. Không có gì thay đổi."
+
+#: includes/class-blokbay-tutor-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "Không thể xác minh kết nối (đã hết hạn hoặc được bắt đầu ở trình duyệt khác). Hãy nhấn nút lần nữa."
+
+#: includes/class-blokbay-tutor-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "Blokbay không thể hoàn tất kết nối. Hãy thử lại sau một phút, hoặc dán các khóa API vào phần cài đặt nâng cao."
+
+#: includes/class-blokbay-tutor-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "Email này đã có tài khoản Blokbay. Hãy dùng \"Connect with Blokbay\" để kết nối trang web này với tài khoản đó."
+
+#: includes/class-blokbay-tutor-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "Hiện có quá nhiều lượt kích hoạt từ đây. Hãy dùng \"Connect with Blokbay\", hoặc thử lại sau."
+
+#: includes/class-blokbay-tutor-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "Địa chỉ ví không hợp lệ: hãy dán một địa chỉ EVM (0x theo sau là 40 ký tự)."
+
+#: includes/class-blokbay-tutor-connect.php:536
+msgid "Enter a valid email address."
+msgstr "Nhập một địa chỉ email hợp lệ."
+
+#: includes/class-blokbay-tutor-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "Kích hoạt một lần nhấp cần địa chỉ https công khai cho trang web này. Thay vào đó hãy dán các khóa API vào phần cài đặt nâng cao."
+
+#: includes/class-blokbay-tutor-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "Đã kết nối với Blokbay"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-tutor-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "Tài khoản Blokbay: %s"
+
+#: includes/class-blokbay-tutor-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "Mở bảng điều khiển Blokbay"
+
+#: includes/class-blokbay-tutor-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "Kết nối với Blokbay chỉ bằng một cú nhấp"
+
+#: includes/class-blokbay-tutor-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "Đăng nhập Blokbay (hoặc tạo tài khoản), xác nhận ví bạn muốn nhận tiền rồi quay lại đây: khóa và thông báo thanh toán được thiết lập sẵn cho bạn. Không cần sao chép gì."
+
+#: includes/class-blokbay-tutor-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "Hoặc bắt đầu chỉ với một ví"
+
+#: includes/class-blokbay-tutor-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "Nhập địa chỉ ví bạn muốn nhận tiền và email của bạn. Thanh toán hoạt động ngay và đi thẳng vào ví đó; chúng tôi tạo tài khoản Blokbay và gửi email cho bạn liên kết tới bảng điều khiển."
+
+#: includes/class-blokbay-tutor-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "Địa chỉ ví (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+
+#: includes/class-blokbay-tutor-connect.php:581
+msgid "Email"
+msgstr "Email"
+
+#: includes/class-blokbay-tutor-connect.php:583
+msgid "Activate"
+msgstr "Kích hoạt"
+
+#: includes/class-blokbay-tutor-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "Chỉ địa chỉ công khai: Blokbay không bao giờ hỏi khóa riêng tư hay cụm từ khôi phục. Đã có tài khoản Blokbay? Hãy dùng \"Connect with Blokbay\"."
+
+#: includes/class-blokbay-tutor-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "Chưa có ví? Tạo ví trong 2 phút."
+
+#: includes/class-blokbay-tutor-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "Đừng dùng địa chỉ nạp tiền của sàn giao dịch: hãy dùng ví mà bạn tự giữ khóa."
+
+#: includes/class-blokbay-tutor-connect.php:585
+msgid "Which wallet to choose"
+msgstr "Nên chọn ví nào"
+
+#: includes/class-blokbay-tutor-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "Cài đặt nâng cao: khóa API (dành cho nhà phát triển)"
+
+#: includes/class-blokbay-tutor-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "Các trường này được điền tự động khi bạn kết nối. Chỉ dán khóa bằng tay nếu bạn tự quản lý chúng."
 
 #: includes/class-blokbay-tutor-payment.php:103
 msgid "Order not found."
@@ -35,31 +230,39 @@ msgstr "Đơn hàng %d"
 msgid "The crypto payment could not be created. Please try again in a moment."
 msgstr "Không thể tạo khoản thanh toán bằng tiền mã hóa. Vui lòng thử lại sau giây lát."
 
-#: includes/class-blokbay-tutor-plugin.php:47
+#: includes/class-blokbay-tutor-plugin.php:123 includes/class-blokbay-tutor-plugin.php:124 includes/class-blokbay-tutor-plugin.php:139
+msgid "Crypto (Blokbay) for Tutor LMS"
+msgstr "Crypto (Blokbay) cho Tutor LMS"
+
+#: includes/class-blokbay-tutor-plugin.php:143
+msgid "Open the payment methods of Tutor LMS"
+msgstr "Mở các phương thức thanh toán của Tutor LMS"
+
+#: includes/class-blokbay-tutor-plugin.php:151
 msgid "Blokbay Crypto Payment Gateway for Tutor LMS needs Tutor LMS 3.0 or later with its native e-commerce (Monetization: Tutor LMS)."
 msgstr "Blokbay Crypto Payment Gateway for Tutor LMS cần Tutor LMS 3.0 trở lên với thương mại điện tử tích hợp (Kiếm tiền: Tutor LMS)."
 
-#: includes/class-blokbay-tutor-plugin.php:60 includes/class-blokbay-tutor-plugin.php:117
+#: includes/class-blokbay-tutor-plugin.php:164 includes/class-blokbay-tutor-plugin.php:221
 msgid "Crypto (Blokbay)"
 msgstr "Tiền mã hóa (Blokbay)"
 
-#: includes/class-blokbay-tutor-plugin.php:70
+#: includes/class-blokbay-tutor-plugin.php:174
 msgid "Secret key (sk_live_...)"
 msgstr "Khóa bí mật (sk_live_...)"
 
-#: includes/class-blokbay-tutor-plugin.php:76
+#: includes/class-blokbay-tutor-plugin.php:180
 msgid "Public key (pk_live_...)"
 msgstr "Khóa công khai (pk_live_...)"
 
-#: includes/class-blokbay-tutor-plugin.php:82
+#: includes/class-blokbay-tutor-plugin.php:186
 msgid "Webhook signing secret (whsec_...)"
 msgstr "Khóa bí mật ký webhook (whsec_...)"
 
-#: includes/class-blokbay-tutor-plugin.php:88
+#: includes/class-blokbay-tutor-plugin.php:192
 msgid "Webhook URL (paste it in the Blokbay dashboard)"
 msgstr "URL webhook (dán vào bảng điều khiển Blokbay)"
 
-#: includes/class-blokbay-tutor-plugin.php:285 includes/class-blokbay-tutor-plugin.php:289
+#: includes/class-blokbay-tutor-plugin.php:389 includes/class-blokbay-tutor-plugin.php:393
 msgid "This link is not valid."
 msgstr "Liên kết này không hợp lệ."
 

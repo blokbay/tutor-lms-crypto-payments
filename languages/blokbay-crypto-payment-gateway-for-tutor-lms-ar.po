@@ -13,9 +13,204 @@ msgstr ""
 "X-Domain: blokbay-crypto-payment-gateway-for-tutor-lms\n"
 "Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
 
-#: blokbay-crypto-payment-gateway-for-tutor-lms.php:47
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:48
 msgid "Settings"
 msgstr "الإعدادات"
+
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:49 includes/class-blokbay-tutor-connect.php:559
+msgid "Connect with Blokbay"
+msgstr "Connect with Blokbay"
+
+#: includes/class-blokbay-tutor-connect.php:176
+msgid "Sorry, you are not allowed to do that."
+msgstr "عذرًا، غير مسموح لك بفعل ذلك."
+
+#: includes/class-blokbay-tutor-connect.php:430
+msgid "OK:"
+msgstr "سليم:"
+
+#: includes/class-blokbay-tutor-connect.php:430
+msgid "To do:"
+msgstr "مطلوب:"
+
+#: includes/class-blokbay-tutor-connect.php:454
+msgid "Blokbay does not accept the saved secret key (it was replaced or mistyped): payments cannot be created."
+msgstr "لا يقبل Blokbay المفتاح السري المحفوظ (تم استبداله أو كُتب خطأ): لا يمكن إنشاء المدفوعات."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-tutor-connect.php:454 includes/class-blokbay-tutor-connect.php:482 includes/class-blokbay-tutor-connect.php:485 includes/class-blokbay-tutor-connect.php:569
+msgid "Connect again"
+msgstr "أعد الربط"
+
+#: includes/class-blokbay-tutor-connect.php:456
+msgid "Blokbay could not be reached right now, so the status cannot be shown. Reload this page in a minute."
+msgstr "تعذّر الوصول إلى Blokbay الآن، لذا لا يمكن عرض الحالة. أعد تحميل هذه الصفحة بعد دقيقة."
+
+#: includes/class-blokbay-tutor-connect.php:460
+msgid "Connected: the API keys are valid."
+msgstr "متصل: مفاتيح API صالحة."
+
+#. translators: %s: list of coins, for example "USDT, USDC, ETH".
+#: includes/class-blokbay-tutor-connect.php:471
+#, php-format
+msgid "Wallet set: your customers can pay with %s."
+msgstr "المحفظة مضبوطة: يمكن لعملائك الدفع بـ %s."
+
+#: includes/class-blokbay-tutor-connect.php:473
+msgid "No wallet address yet: customers cannot pay until you add the address where you want to be paid."
+msgstr "لا يوجد عنوان محفظة بعد: لن يتمكن العملاء من الدفع حتى تضيف العنوان الذي تريد استلام المدفوعات عليه."
+
+#: includes/class-blokbay-tutor-connect.php:473
+msgid "Add your wallet"
+msgstr "أضف محفظتك"
+
+#: includes/class-blokbay-tutor-connect.php:482
+msgid "Payment notifications are not set up: Blokbay does not know the address of this site, so payments are confirmed only when the customer comes back."
+msgstr "إشعارات الدفع غير مضبوطة: لا يعرف Blokbay عنوان هذا الموقع، لذا لا تُؤكَّد المدفوعات إلا عند عودة العميل."
+
+#. translators: %s: host name of another site.
+#: includes/class-blokbay-tutor-connect.php:485
+#, php-format
+msgid "Payment notifications go to another site (%s), not to this site."
+msgstr "إشعارات الدفع تذهب إلى موقع آخر (%s) لا إلى هذا الموقع."
+
+#. translators: %s: date and time.
+#: includes/class-blokbay-tutor-connect.php:488
+#, php-format
+msgid "Payment notifications work: last event received on %s."
+msgstr "إشعارات الدفع تعمل: آخر حدث استُلم في %s."
+
+#: includes/class-blokbay-tutor-connect.php:490
+msgid "No payment notification has reached this site yet. Send a test event from your Blokbay dashboard and reload this page."
+msgstr "لم يصل أي إشعار دفع إلى هذا الموقع بعد. أرسل حدثًا تجريبيًا من لوحة تحكم Blokbay ثم أعد تحميل هذه الصفحة."
+
+#: includes/class-blokbay-tutor-connect.php:490
+msgid "Send a test event"
+msgstr "أرسل حدثًا تجريبيًا"
+
+#. translators: 1: amount, 2: currency, 3: date and time.
+#: includes/class-blokbay-tutor-connect.php:498
+#, php-format
+msgid "Last payment received: %1$s %2$s on %3$s."
+msgstr "آخر دفعة مستلمة: %1$s %2$s في %3$s."
+
+#: includes/class-blokbay-tutor-connect.php:500
+msgid "No payment received yet. Make a real test payment of 1 USD and watch it arrive in your wallet."
+msgstr "لم تُستلم أي دفعة بعد. نفّذ دفعة تجريبية حقيقية بقيمة 1 USD وشاهدها تصل إلى محفظتك."
+
+#: includes/class-blokbay-tutor-connect.php:513
+msgid "Status"
+msgstr "الحالة"
+
+#: includes/class-blokbay-tutor-connect.php:515
+msgid "Make a 1 USD test payment"
+msgstr "نفّذ دفعة تجريبية بقيمة 1 USD"
+
+#: includes/class-blokbay-tutor-connect.php:528
+msgid "Your site is connected to Blokbay: the keys and the payment notifications are set up."
+msgstr "موقعك مرتبط بـ Blokbay: المفاتيح وإشعارات الدفع مضبوطة."
+
+#: includes/class-blokbay-tutor-connect.php:529
+msgid "Crypto payments are active and go straight to your wallet. We created your Blokbay account: check your inbox to open your dashboard."
+msgstr "مدفوعات العملات الرقمية مفعّلة وتصل مباشرة إلى محفظتك. أنشأنا حسابك في Blokbay: تفقد بريدك لفتح لوحة التحكم."
+
+#: includes/class-blokbay-tutor-connect.php:530
+msgid "The connection was cancelled. Nothing was changed."
+msgstr "أُلغي الربط. لم يتغير شيء."
+
+#: includes/class-blokbay-tutor-connect.php:531
+msgid "The connection could not be verified (it expired or was started in another browser). Click the button again."
+msgstr "تعذّر التحقق من الربط (انتهت صلاحيته أو بدأ في متصفح آخر). اضغط الزر مرة أخرى."
+
+#: includes/class-blokbay-tutor-connect.php:532
+msgid "Blokbay could not complete the connection. Try again in a minute, or paste your API keys in the advanced settings."
+msgstr "لم يتمكن Blokbay من إكمال الربط. حاول مجددًا بعد دقيقة، أو الصق مفاتيح API في الإعدادات المتقدمة."
+
+#: includes/class-blokbay-tutor-connect.php:533
+msgid "This email already has a Blokbay account. Use \"Connect with Blokbay\" to connect this site to it."
+msgstr "لهذا البريد الإلكتروني حساب في Blokbay بالفعل. استخدم «Connect with Blokbay» لربط هذا الموقع به."
+
+#: includes/class-blokbay-tutor-connect.php:534
+msgid "Too many activations from here right now. Use \"Connect with Blokbay\" instead, or try again later."
+msgstr "عمليات تفعيل كثيرة من هنا حاليًا. استخدم «Connect with Blokbay» بدلًا من ذلك، أو حاول لاحقًا."
+
+#: includes/class-blokbay-tutor-connect.php:535
+msgid "The wallet address is not valid: paste an EVM address (0x followed by 40 characters)."
+msgstr "عنوان المحفظة غير صالح: الصق عنوان EVM (0x متبوعًا بـ 40 حرفًا)."
+
+#: includes/class-blokbay-tutor-connect.php:536
+msgid "Enter a valid email address."
+msgstr "أدخل عنوان بريد إلكتروني صالحًا."
+
+#: includes/class-blokbay-tutor-connect.php:537
+msgid "One-click activation needs a public https address for this site. Paste your API keys in the advanced settings instead."
+msgstr "التفعيل بنقرة واحدة يحتاج إلى عنوان https عام لهذا الموقع. الصق مفاتيح API في الإعدادات المتقدمة بدلًا من ذلك."
+
+#: includes/class-blokbay-tutor-connect.php:563
+msgid "Connected to Blokbay"
+msgstr "مرتبط بـ Blokbay"
+
+#. translators: %s: email address of the Blokbay account.
+#: includes/class-blokbay-tutor-connect.php:566
+#, php-format
+msgid "Blokbay account: %s"
+msgstr "حساب Blokbay: %s"
+
+#: includes/class-blokbay-tutor-connect.php:568
+msgid "Open the Blokbay dashboard"
+msgstr "افتح لوحة تحكم Blokbay"
+
+#: includes/class-blokbay-tutor-connect.php:572
+msgid "Connect with Blokbay in one click"
+msgstr "اربط بـ Blokbay بنقرة واحدة"
+
+#: includes/class-blokbay-tutor-connect.php:573
+msgid "Sign in to Blokbay (or create your account), confirm the wallet where you want to be paid and come back here: the keys and the payment notifications are set up for you. Nothing to copy."
+msgstr "سجّل الدخول إلى Blokbay (أو أنشئ حسابك)، أكّد المحفظة التي تريد استلام المدفوعات عليها ثم عد إلى هنا: تُضبط المفاتيح وإشعارات الدفع تلقائيًا. لا شيء تنسخه."
+
+#: includes/class-blokbay-tutor-connect.php:577
+msgid "Or start with just a wallet"
+msgstr "أو ابدأ بمحفظة فقط"
+
+#: includes/class-blokbay-tutor-connect.php:578
+msgid "Enter the wallet address where you want to be paid and your email. Payments work right away and go straight to that wallet; we create your Blokbay account and email you the link to your dashboard."
+msgstr "أدخل عنوان المحفظة التي تريد استلام المدفوعات عليها وبريدك الإلكتروني. تعمل المدفوعات فورًا وتصل مباشرة إلى تلك المحفظة؛ ننشئ حسابك في Blokbay ونرسل إليك رابط لوحة التحكم بالبريد."
+
+#: includes/class-blokbay-tutor-connect.php:579
+msgid "Wallet address (EVM: Ethereum, Polygon, BNB Chain, Base, Arbitrum)"
+msgstr "عنوان المحفظة (EVM: Ethereum، Polygon، BNB Chain، Base، Arbitrum)"
+
+#: includes/class-blokbay-tutor-connect.php:581
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#: includes/class-blokbay-tutor-connect.php:583
+msgid "Activate"
+msgstr "تفعيل"
+
+#: includes/class-blokbay-tutor-connect.php:584
+msgid "Only the public address: Blokbay never asks for private keys or recovery phrases. Already have a Blokbay account? Use \"Connect with Blokbay\"."
+msgstr "العنوان العام فقط: لا يطلب Blokbay أبدًا مفاتيح خاصة أو عبارات استرداد. لديك حساب في Blokbay بالفعل؟ استخدم «Connect with Blokbay»."
+
+#: includes/class-blokbay-tutor-connect.php:585
+msgid "No wallet yet? Create one in 2 minutes."
+msgstr "ليست لديك محفظة بعد؟ أنشئها في دقيقتين."
+
+#: includes/class-blokbay-tutor-connect.php:585
+msgid "Do not use the deposit address of an exchange: use a wallet whose keys you hold."
+msgstr "لا تستخدم عنوان الإيداع في منصة تداول: استخدم محفظة تملك أنت مفاتيحها."
+
+#: includes/class-blokbay-tutor-connect.php:585
+msgid "Which wallet to choose"
+msgstr "أي محفظة تختار"
+
+#: includes/class-blokbay-tutor-connect.php:662
+msgid "Advanced settings: API keys (for developers)"
+msgstr "إعدادات متقدمة: مفاتيح API (للمطورين)"
+
+#: includes/class-blokbay-tutor-connect.php:671
+msgid "These fields are filled in automatically when you connect. Paste keys by hand only if you manage them yourself."
+msgstr "تُملأ هذه الحقول تلقائيًا عند الربط. الصق المفاتيح يدويًا فقط إذا كنت تديرها بنفسك."
 
 #: includes/class-blokbay-tutor-payment.php:103
 msgid "Order not found."
@@ -35,31 +230,39 @@ msgstr "الطلب %d"
 msgid "The crypto payment could not be created. Please try again in a moment."
 msgstr "تعذّر إنشاء الدفع بالعملات المشفرة. يُرجى المحاولة مرة أخرى بعد قليل."
 
-#: includes/class-blokbay-tutor-plugin.php:47
+#: includes/class-blokbay-tutor-plugin.php:123 includes/class-blokbay-tutor-plugin.php:124 includes/class-blokbay-tutor-plugin.php:139
+msgid "Crypto (Blokbay) for Tutor LMS"
+msgstr "العملات الرقمية (Blokbay) لـ Tutor LMS"
+
+#: includes/class-blokbay-tutor-plugin.php:143
+msgid "Open the payment methods of Tutor LMS"
+msgstr "افتح طرق الدفع في Tutor LMS"
+
+#: includes/class-blokbay-tutor-plugin.php:151
 msgid "Blokbay Crypto Payment Gateway for Tutor LMS needs Tutor LMS 3.0 or later with its native e-commerce (Monetization: Tutor LMS)."
 msgstr "تتطلب إضافة Blokbay Crypto Payment Gateway for Tutor LMS الإصدار 3.0 أو أحدث من Tutor LMS مع التجارة الإلكترونية المدمجة (تحقيق الدخل: Tutor LMS)."
 
-#: includes/class-blokbay-tutor-plugin.php:60 includes/class-blokbay-tutor-plugin.php:117
+#: includes/class-blokbay-tutor-plugin.php:164 includes/class-blokbay-tutor-plugin.php:221
 msgid "Crypto (Blokbay)"
 msgstr "العملات المشفرة (Blokbay)"
 
-#: includes/class-blokbay-tutor-plugin.php:70
+#: includes/class-blokbay-tutor-plugin.php:174
 msgid "Secret key (sk_live_...)"
 msgstr "المفتاح السري (sk_live_...)"
 
-#: includes/class-blokbay-tutor-plugin.php:76
+#: includes/class-blokbay-tutor-plugin.php:180
 msgid "Public key (pk_live_...)"
 msgstr "المفتاح العام (pk_live_...)"
 
-#: includes/class-blokbay-tutor-plugin.php:82
+#: includes/class-blokbay-tutor-plugin.php:186
 msgid "Webhook signing secret (whsec_...)"
 msgstr "سر توقيع الويب هوك (whsec_...)"
 
-#: includes/class-blokbay-tutor-plugin.php:88
+#: includes/class-blokbay-tutor-plugin.php:192
 msgid "Webhook URL (paste it in the Blokbay dashboard)"
 msgstr "رابط الويب هوك (الصقه في لوحة تحكم Blokbay)"
 
-#: includes/class-blokbay-tutor-plugin.php:285 includes/class-blokbay-tutor-plugin.php:289
+#: includes/class-blokbay-tutor-plugin.php:389 includes/class-blokbay-tutor-plugin.php:393
 msgid "This link is not valid."
 msgstr "هذا الرابط غير صالح."
 
