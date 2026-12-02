@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Language: vi\n"
+"Project-Id-Version: Blokbay Crypto Payment Gateway for Tutor LMS 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-payment-gateway-for-tutor-lms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay <mail@blokbay.com>\n"
+"X-Domain: blokbay-crypto-payment-gateway-for-tutor-lms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:47
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: includes/class-blokbay-tutor-payment.php:103
+msgid "Order not found."
+msgstr "Không tìm thấy đơn hàng."
+
+#: includes/class-blokbay-tutor-payment.php:107
+msgid "This currency cannot be paid in crypto. Please contact the site owner."
+msgstr "Không thể thanh toán loại tiền tệ này bằng tiền mã hóa. Vui lòng liên hệ chủ sở hữu trang web."
+
+#. translators: %d: order number.
+#: includes/class-blokbay-tutor-payment.php:120
+#, php-format
+msgid "Order %d"
+msgstr "Đơn hàng %d"
+
+#: includes/class-blokbay-tutor-payment.php:132
+msgid "The crypto payment could not be created. Please try again in a moment."
+msgstr "Không thể tạo khoản thanh toán bằng tiền mã hóa. Vui lòng thử lại sau giây lát."
+
+#: includes/class-blokbay-tutor-plugin.php:47
+msgid "Blokbay Crypto Payment Gateway for Tutor LMS needs Tutor LMS 3.0 or later with its native e-commerce (Monetization: Tutor LMS)."
+msgstr "Blokbay Crypto Payment Gateway for Tutor LMS cần Tutor LMS 3.0 trở lên với thương mại điện tử tích hợp (Kiếm tiền: Tutor LMS)."
+
+#: includes/class-blokbay-tutor-plugin.php:60 includes/class-blokbay-tutor-plugin.php:117
+msgid "Crypto (Blokbay)"
+msgstr "Tiền mã hóa (Blokbay)"
+
+#: includes/class-blokbay-tutor-plugin.php:70
+msgid "Secret key (sk_live_...)"
+msgstr "Khóa bí mật (sk_live_...)"
+
+#: includes/class-blokbay-tutor-plugin.php:76
+msgid "Public key (pk_live_...)"
+msgstr "Khóa công khai (pk_live_...)"
+
+#: includes/class-blokbay-tutor-plugin.php:82
+msgid "Webhook signing secret (whsec_...)"
+msgstr "Khóa bí mật ký webhook (whsec_...)"
+
+#: includes/class-blokbay-tutor-plugin.php:88
+msgid "Webhook URL (paste it in the Blokbay dashboard)"
+msgstr "URL webhook (dán vào bảng điều khiển Blokbay)"
+
+#: includes/class-blokbay-tutor-plugin.php:285 includes/class-blokbay-tutor-plugin.php:289
+msgid "This link is not valid."
+msgstr "Liên kết này không hợp lệ."
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php
+msgid "Blokbay Crypto Payment Gateway for Tutor LMS"
+msgstr "Blokbay Crypto Payment Gateway for Tutor LMS"
+
+#. Description of the plugin
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php
+msgid "Sell online courses in crypto with the native checkout of Tutor LMS: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Students are enrolled when the payment is confirmed. 1% per payment."
+msgstr "Bán khóa học trực tuyến bằng tiền mã hóa qua trang thanh toán tích hợp của Tutor LMS: USDT, USDC, ETH, BTC và SOL được trả thẳng vào ví của bạn. Học viên được ghi danh khi thanh toán được xác nhận. 1% mỗi giao dịch."

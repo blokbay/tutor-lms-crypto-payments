@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Language: zh_CN\n"
+"Project-Id-Version: Blokbay Crypto Payment Gateway for Tutor LMS 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/blokbay-crypto-payment-gateway-for-tutor-lms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01 00:00+0000\n"
+"PO-Revision-Date: 2026-12-01 00:00+0000\n"
+"Last-Translator: Blokbay <mail@blokbay.com>\n"
+"Language-Team: Blokbay <mail@blokbay.com>\n"
+"X-Domain: blokbay-crypto-payment-gateway-for-tutor-lms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:47
+msgid "Settings"
+msgstr "设置"
+
+#: includes/class-blokbay-tutor-payment.php:103
+msgid "Order not found."
+msgstr "未找到订单。"
+
+#: includes/class-blokbay-tutor-payment.php:107
+msgid "This currency cannot be paid in crypto. Please contact the site owner."
+msgstr "此货币无法用加密货币支付。请联系网站所有者。"
+
+#. translators: %d: order number.
+#: includes/class-blokbay-tutor-payment.php:120
+#, php-format
+msgid "Order %d"
+msgstr "订单 %d"
+
+#: includes/class-blokbay-tutor-payment.php:132
+msgid "The crypto payment could not be created. Please try again in a moment."
+msgstr "无法创建加密货币付款。请稍后再试。"
+
+#: includes/class-blokbay-tutor-plugin.php:47
+msgid "Blokbay Crypto Payment Gateway for Tutor LMS needs Tutor LMS 3.0 or later with its native e-commerce (Monetization: Tutor LMS)."
+msgstr "Blokbay Crypto Payment Gateway for Tutor LMS 需要 Tutor LMS 3.0 或更高版本及其原生电子商务（变现：Tutor LMS）。"
+
+#: includes/class-blokbay-tutor-plugin.php:60 includes/class-blokbay-tutor-plugin.php:117
+msgid "Crypto (Blokbay)"
+msgstr "加密货币 (Blokbay)"
+
+#: includes/class-blokbay-tutor-plugin.php:70
+msgid "Secret key (sk_live_...)"
+msgstr "密钥 (sk_live_...)"
+
+#: includes/class-blokbay-tutor-plugin.php:76
+msgid "Public key (pk_live_...)"
+msgstr "公钥 (pk_live_...)"
+
+#: includes/class-blokbay-tutor-plugin.php:82
+msgid "Webhook signing secret (whsec_...)"
+msgstr "Webhook 签名密钥 (whsec_...)"
+
+#: includes/class-blokbay-tutor-plugin.php:88
+msgid "Webhook URL (paste it in the Blokbay dashboard)"
+msgstr "Webhook URL（粘贴到 Blokbay 控制台）"
+
+#: includes/class-blokbay-tutor-plugin.php:285 includes/class-blokbay-tutor-plugin.php:289
+msgid "This link is not valid."
+msgstr "此链接无效。"
+
+#. Plugin Name of the plugin
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php
+msgid "Blokbay Crypto Payment Gateway for Tutor LMS"
+msgstr "Blokbay Crypto Payment Gateway for Tutor LMS"
+
+#. Description of the plugin
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php
+msgid "Sell online courses in crypto with the native checkout of Tutor LMS: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Students are enrolled when the payment is confirmed. 1% per payment."
+msgstr "通过 Tutor LMS 原生结账以加密货币销售在线课程：USDT、USDC、ETH、BTC 和 SOL 直接付到您的钱包。付款确认后学员即被注册。每笔付款 1%。"

@@ -1,0 +1,139 @@
+=== Blokbay Crypto Payment Gateway for Tutor LMS ===
+Contributors: blokbay
+Tags: crypto payment gateway, tutor lms, sell courses, usdt, bitcoin
+Requires at least: 6.7
+Tested up to: 7.1
+Requires PHP: 7.4
+Requires Plugins: tutor
+Stable tag: 1.0.0
+License: GPLv2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Crypto payment gateway for Tutor LMS: sell online courses in USDT, USDC, ETH, BTC and SOL, paid straight to your wallet. Students enrolled on payment.
+
+== Description ==
+
+Blokbay Crypto Payment Gateway for Tutor LMS adds "Crypto (Blokbay)" to the native checkout of Tutor LMS, so course creators, academies and coaches can sell online courses in crypto. The student pays in USDT, USDC, ETH, Bitcoin or SOL on a Blokbay payment page with your site name, comes back to the order confirmation of Tutor LMS and is enrolled as soon as the payment is confirmed.
+
+= Why sell courses in crypto with Blokbay =
+
+* **The money arrives in your wallet right away.** When the student pays from a connected wallet, the payment is split in the same transaction by a public smart contract on the EVM networks: your share goes straight to your own wallet. When the student pays by address and QR code, they make two exact transfers, one of them to your address (Bitcoin always works this way).
+* **Blokbay never holds your funds.** There is no balance on our side, so there is nothing to be held, frozen or released later.
+* **No paperwork.** Open your Blokbay account with your email, add your wallet addresses and create your keys. No documents to send.
+* **Simple pricing.** A fixed 1% of each payment, withheld automatically: your wallet receives 99%. No monthly fee, no setup fee. The 1% is recorded as the fee of each order, so the earnings reports of Tutor LMS show what you received.
+* **No chargebacks.** A confirmed blockchain transfer cannot be reversed by the payer.
+
+= Facts =
+
+* Works with: Tutor LMS 3.0 or later with its native e-commerce (Settings > Monetization: Tutor LMS), tested with Tutor LMS 4.2.4; WordPress 6.7 or later; PHP 7.4 or later.
+* Sells: courses and bundles bought through the native cart and checkout of Tutor LMS, with coupons and taxes calculated by Tutor LMS.
+* Coins and networks: USDT and USDC on Ethereum, BNB Smart Chain (BSC), Arbitrum, Polygon and Solana; USDC on Base; ETH on Ethereum, Base and Arbitrum; SOL on Solana; Bitcoin (BTC) from the equivalent of 100 USD.
+* Shop currencies: USD, EUR, GBP, CHF, JPY, CAD, AUD, SGD, HKD or AED. The student pays in crypto at the current exchange rate.
+* Fee: 1% of each payment. No monthly cost.
+* Languages: English, Italian, French, German, Spanish, Portuguese (Brazil), Russian, Chinese (Simplified), Japanese, Hindi, Korean, Turkish, Indonesian, Arabic, Vietnamese and Polish.
+* License: GPLv2 or later.
+
+= How it works =
+
+1. The student adds a course to the cart and chooses "Crypto (Blokbay)" at checkout.
+2. Tutor LMS creates the order and the student is sent to the Blokbay payment page, where they choose the coin and the network.
+3. When the payment is confirmed, Blokbay sends a signed webhook: Tutor LMS marks the order paid and completed, saves the blockchain transaction and enrolls the student.
+4. The student comes back to the order confirmation page. If the webhook is still on its way, the return checks the payment status with the Blokbay API first.
+
+= Security =
+
+* Signed webhooks (HMAC SHA-256, 5 minute tolerance), checked in constant time; a request with a wrong signature, another account or a different amount is refused with HTTP 400.
+* Amount, currency and order reference are checked before an order is completed.
+* Idempotent payment creation and a signed return link for each order.
+
+= Limits =
+
+* Subscription plans of Tutor LMS Pro are not supported: a crypto wallet cannot be charged automatically, so recurring payments are not offered with this method. One-time course purchases work in the free and in the Pro version.
+* If you sell courses through WooCommerce instead of the native e-commerce, use the Blokbay Crypto Payment Gateway for WooCommerce.
+* Refunds are sent by you from your wallet; there is no refund button.
+
+You remain responsible for your site, your courses and your obligations towards your students and the authorities.
+
+== External services ==
+
+This plugin connects to the Blokbay payments service (https://blokbay.com), which is needed to create and confirm crypto payments. Nothing is sent until a student chooses "Crypto (Blokbay)" and presses the pay button.
+
+What is sent and when:
+
+* When the student pays, the plugin sends to `https://blokbay.com/api/v1/payments`, with your secret key: the order total and currency, a reference (`tutor-` followed by the order id), a description (the course names), the email of the student, the return address on your site (it contains the order id and a signed key) and the cancel address of Tutor LMS, with an `Idempotency-Key` header built from the order id and the amount. The student is then redirected to the Blokbay payment page `https://blokbay.com/pay/<payment id>`.
+* When the student comes back, the plugin asks `https://blokbay.com/api/v1/payments/<payment id>` for the payment status (no student data is sent).
+* Blokbay sends signed webhook requests to your site (`https://your-site/wp-json/tutor/v1/ecommerce-webhook/blokbay`, the webhook address of Tutor LMS) when a payment is paid or expires. The plugin only reads them.
+
+No data is sent to any other service, and the plugin does not collect usage statistics.
+
+* Terms of service: https://blokbay.com/terms
+* Privacy policy: https://blokbay.com/privacy
+* API documentation: https://blokbay.com/docs/api
+
+== Installation ==
+
+1. In Tutor LMS > Settings > Monetization choose "Tutor LMS" as the e-commerce engine and set the currency.
+2. Install this plugin from Plugins > Add New (search "Blokbay Tutor LMS"), or upload the zip in Plugins > Add New > Upload Plugin, then activate it.
+3. Open your Blokbay dashboard at https://blokbay.com/dashboard/gateway ("Payments on your site"): add your wallet addresses, create the secret key (shown only once) and copy the public key and the webhook signing secret.
+4. In Tutor LMS > Settings > Monetization > Payment Methods open "Crypto (Blokbay)", paste the three keys, turn it on and press "Save Changes".
+5. Copy the webhook URL shown there into the Blokbay dashboard and press "Send a test event".
+6. Make a small real purchase (from the equivalent of 1 USD with stablecoins on Polygon or Base the network fee is a few cents). There is no test mode with fake money.
+
+== Frequently Asked Questions ==
+
+= How do I sell Tutor LMS courses for crypto? =
+
+Use the native e-commerce of Tutor LMS, install this plugin and turn on "Crypto (Blokbay)" in Tutor LMS > Settings > Monetization > Payment Methods. Students then pay courses in USDT, USDC, ETH, BTC or SOL and are enrolled automatically.
+
+= When is the student enrolled? =
+
+As soon as the payment is confirmed: the signed webhook completes the order in Tutor LMS, which enrolls the student. If the student comes back before the webhook, the return checks the payment status with the Blokbay API.
+
+= Does it work with the free version of Tutor LMS? =
+
+Yes. It uses the native e-commerce and payment gateway framework of Tutor LMS 3.0 and later, available in the free version.
+
+= Can students pay a subscription plan in crypto? =
+
+No. Subscription plans need automatic charges, which a crypto wallet does not allow. Sell courses as one-time purchases.
+
+= Does Blokbay hold my money? =
+
+No. Payments from a connected wallet are split in the same transaction and your share goes straight to your wallet. Blokbay has no balance in your name.
+
+= How much does it cost? =
+
+A fixed 1% of each payment, withheld automatically. There is no monthly fee and no fixed cost.
+
+= Do I have to send documents to open an account? =
+
+No. You open the account with your email and add your wallet addresses.
+
+= I sell my courses with WooCommerce. Which plugin do I need? =
+
+The Blokbay Crypto Payment Gateway for WooCommerce. This plugin is for the native checkout of Tutor LMS.
+
+= Is there a test mode? =
+
+There is no test mode with fake money, so that a test can never enroll students without a real payment. A real payment of 1 USD with USDC on Polygon or Base costs a few cents of network fee.
+
+= Where do I get support? =
+
+Use the support forum of this plugin or write to mail@blokbay.com.
+
+== Screenshots ==
+
+1. "Crypto (Blokbay)" in the checkout of Tutor LMS.
+2. The Blokbay payment page: the student chooses the coin and pays from their wallet.
+3. Tutor LMS > Settings > Monetization > Payment Methods > Crypto (Blokbay).
+4. The order confirmation of Tutor LMS after the payment.
+
+== Changelog ==
+
+= 1.0.0 =
+* First release: crypto payment gateway for the native e-commerce of Tutor LMS, signed webhooks through the webhook address of Tutor LMS, status check on return, 1% fee recorded on each order, translations in 15 languages.
+
+== Upgrade Notice ==
+
+= 1.0.0 =
+First release.
