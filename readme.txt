@@ -77,7 +77,7 @@ No data is sent to any other service, and the plugin does not collect usage stat
 3. Open your Blokbay dashboard at https://blokbay.com/dashboard/gateway ("Payments on your site"): add your wallet addresses, create the secret key (shown only once) and copy the public key and the webhook signing secret.
 4. In Tutor LMS > Settings > Monetization > Payment Methods open "Crypto (Blokbay)", paste the three keys, turn it on and press "Save Changes".
 5. Copy the webhook URL shown there into the Blokbay dashboard and press "Send a test event".
-6. Make a small real purchase (from the equivalent of 1 USD with stablecoins on Polygon or Base the network fee is a few cents). There is no test mode with fake money.
+6. Test it: in the Blokbay dashboard, under Payments on your site, turn on Test mode, buy a course and press "Simulate payment" on the payment page: no money moves. While test mode is on, real orders can also be marked as paid and students enrolled without any payment, so turn it off before real sales.
 
 == Frequently Asked Questions ==
 
@@ -115,7 +115,11 @@ The Blokbay Crypto Payment Gateway for WooCommerce. This plugin is for the nativ
 
 = Is there a test mode? =
 
-There is no test mode with fake money, so that a test can never enroll students without a real payment. A real payment of 1 USD with USDC on Polygon or Base costs a few cents of network fee.
+Yes. In the Blokbay dashboard (https://blokbay.com/dashboard/gateway, "Payments on your site") turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real orders on your site can also be marked as paid and students enrolled without any payment. Turn it off before you go back to real sales.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
 
 = Where do I get support? =
 
