@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       Blokbay Crypto Payment Gateway for Tutor LMS
+ * Plugin Name:       Blokbay Crypto Payment Gateway for Tutor LMS – Decentralized USDT & USDC
  * Plugin URI:        https://blokbay.com/crypto-payment-gateway
- * Description:       Sell online courses in crypto with the native checkout of Tutor LMS: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Students are enrolled when the payment is confirmed. 1% per payment.
+ * Description:       Decentralized Crypto Payment Gateway. Sell online courses in crypto with the native checkout of Tutor LMS: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Students are enrolled when the payment is confirmed. 1% per payment.
  * Version:           1.1.0
  * Requires at least: 6.7
  * Requires PHP:      7.4

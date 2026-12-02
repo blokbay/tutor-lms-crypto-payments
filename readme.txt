@@ -1,4 +1,4 @@
-=== Blokbay Crypto Payment Gateway for Tutor LMS ===
+=== Blokbay Crypto Payment Gateway for Tutor LMS – Decentralized USDT & USDC ===
 Contributors: blokbay
 Tags: crypto payment gateway, tutor lms, sell courses, usdt, bitcoin
 Requires at least: 6.7
@@ -9,11 +9,11 @@ Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Crypto payment gateway for Tutor LMS: sell online courses in USDT, USDC, ETH, BTC and SOL, paid straight to your wallet. Students enrolled on payment.
+Decentralized Crypto Payment Gateway for Tutor LMS: sell courses in USDT, USDC, ETH, BTC and SOL, paid to your wallet. 1% fee.
 
 == Description ==
 
-Blokbay Crypto Payment Gateway for Tutor LMS adds "Crypto (Blokbay)" to the native checkout of Tutor LMS, so course creators, academies and coaches can sell online courses in crypto. The student pays in USDT, USDC, ETH, Bitcoin or SOL on a Blokbay payment page with your site name, comes back to the order confirmation of Tutor LMS and is enrolled as soon as the payment is confirmed.
+Decentralized Crypto Payment Gateway. Blokbay Crypto Payment Gateway for Tutor LMS adds "Crypto (Blokbay)" to the native checkout of Tutor LMS, so course creators, academies and coaches can sell online courses in crypto. The student pays in USDT, USDC, ETH, Bitcoin or SOL on a Blokbay payment page with your site name, comes back to the order confirmation of Tutor LMS and is enrolled as soon as the payment is confirmed.
 
 = Why sell courses in crypto with Blokbay =
 

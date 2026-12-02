@@ -268,10 +268,10 @@ msgstr "Эта ссылка недействительна."
 
 #. Plugin Name of the plugin
 #: blokbay-crypto-payment-gateway-for-tutor-lms.php
-msgid "Blokbay Crypto Payment Gateway for Tutor LMS"
-msgstr "Blokbay Crypto Payment Gateway for Tutor LMS"
+msgid "Blokbay Crypto Payment Gateway for Tutor LMS – Decentralized USDT & USDC"
+msgstr "Blokbay Crypto Payment Gateway for Tutor LMS – Decentralized USDT & USDC"
 
 #. Description of the plugin
 #: blokbay-crypto-payment-gateway-for-tutor-lms.php
-msgid "Sell online courses in crypto with the native checkout of Tutor LMS: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Students are enrolled when the payment is confirmed. 1% per payment."
-msgstr "Продавайте онлайн-курсы за криптовалюту через встроенную оплату Tutor LMS: USDT, USDC, ETH, BTC и SOL поступают прямо на ваш кошелёк. Студенты зачисляются после подтверждения оплаты. 1% с платежа."
+msgid "Decentralized Crypto Payment Gateway. Sell online courses in crypto with the native checkout of Tutor LMS: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Students are enrolled when the payment is confirmed. 1% per payment."
+msgstr "Decentralized Crypto Payment Gateway. Продавайте онлайн-курсы за криптовалюту через встроенную оплату Tutor LMS: USDT, USDC, ETH, BTC и SOL поступают прямо на ваш кошелёк. Студенты зачисляются после подтверждения оплаты. 1% с платежа."
