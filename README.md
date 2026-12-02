@@ -2,6 +2,8 @@
 
 # Blokbay Crypto Payment Gateway for Tutor LMS: sell courses in USDT, USDC, Bitcoin
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 **Full guide, FAQ and setup in 16 languages: [Crypto payment gateway for Tutor LMS](https://blokbay.com/crypto-payment-gateway/tutor-lms)**
 
 Crypto payment gateway for Tutor LMS: a WordPress plugin that adds "Crypto (Blokbay)" to the native checkout of Tutor LMS, so course creators, academies and coaches can sell online courses paid in USDT, USDC, ETH, Bitcoin or SOL, straight to their own wallet. Students are enrolled as soon as the payment is confirmed. 1% per payment, no monthly fee. License GPL-2.0-or-later.
