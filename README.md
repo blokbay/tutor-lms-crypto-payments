@@ -50,7 +50,7 @@ A real payment of 1 USD with USDC on Polygon or Base also stays available, for a
 | Sells | One-time course and bundle purchases |
 | Requirements | WordPress 6.7+, Tutor LMS 3.0+ with its native e-commerce (tested with 4.2.4), PHP 7.4+ |
 | License | GPL-2.0-or-later |
-| Version | 1.1.0 |
+| Version | 1.1.1 |
 
 ## Limits
 - **Subscription plans of Tutor LMS Pro are not supported**: a crypto wallet cannot be charged automatically. One-time course purchases work in the free and the Pro version.

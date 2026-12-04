@@ -3,7 +3,7 @@
  * Plugin Name:       Blokbay Crypto Payment Gateway for Tutor LMS – Decentralized USDT & USDC
  * Plugin URI:        https://blokbay.com/crypto-payment-gateway
  * Description:       Decentralized Crypto Payment Gateway. Sell online courses in crypto with the native checkout of Tutor LMS: USDT, USDC, ETH, BTC and SOL paid straight to your wallet. Students are enrolled when the payment is confirmed. 1% per payment.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.7
  * Requires PHP:      7.4
  * Requires Plugins:  tutor
@@ -19,21 +19,13 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLOKBAY_TUTOR_VERSION', '1.1.0' );
+define( 'BLOKBAY_TUTOR_VERSION', '1.1.1' );
 define( 'BLOKBAY_TUTOR_FILE', __FILE__ );
 define( 'BLOKBAY_TUTOR_DIR', __DIR__ );
 
 require_once __DIR__ . '/includes/class-blokbay-tutor-api.php';
 require_once __DIR__ . '/includes/class-blokbay-tutor-connect.php';
 require_once __DIR__ . '/includes/class-blokbay-tutor-plugin.php';
-
-/**
- * Loads the translations shipped in /languages (the language packs of WordPress.org take precedence when they exist).
- */
-function blokbay_tutor_load_textdomain() {
-	load_plugin_textdomain( 'blokbay-crypto-payment-gateway-for-tutor-lms', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' ); // phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- bundled translations in 15 languages until the language packs exist.
-}
-add_action( 'init', 'blokbay_tutor_load_textdomain', 1 );
 
 add_action( 'plugins_loaded', array( 'Blokbay_Tutor_Plugin', 'boot' ), 20 );
 
