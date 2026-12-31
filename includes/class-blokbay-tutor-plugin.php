@@ -43,6 +43,22 @@ class Blokbay_Tutor_Plugin {
 	}
 
 	/**
+	 * Cart and checkout pages of Tutor LMS: the optional chat button never goes over them.
+	 *
+	 * @param bool $is_checkout Whether the page is already known to be a checkout.
+	 * @return bool
+	 */
+	public static function is_checkout( $is_checkout ) {
+		foreach ( array( '\Tutor\Ecommerce\CartController', '\Tutor\Ecommerce\CheckoutController' ) as $controller ) {
+			$page = ! $is_checkout && is_callable( array( $controller, 'get_page_id' ) ) ? (int) $controller::get_page_id() : 0;
+			if ( $page && is_page( $page ) ) {
+				return true;
+			}
+		}
+		return $is_checkout;
+	}
+
+	/**
 	 * One-click connection to Blokbay and status panel (page Settings > Crypto (Blokbay) for Tutor LMS).
 	 */
 	public static function connect_init() {
@@ -140,7 +156,9 @@ class Blokbay_Tutor_Plugin {
 		$top = Blokbay_Tutor_Connect::settings_top( self::api() );
 		echo $top; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- HTML built and escaped piece by piece in Blokbay_Tutor_Connect (it contains form fields, which wp_kses_post would remove).
 		echo '<p><strong>' . esc_html( Blokbay_Tutor_Connect::advanced_title() ) . '</strong><br>' . esc_html( Blokbay_Tutor_Connect::advanced_note() ) . '</p>';
-		echo '<p><a class="button" href="' . esc_url( admin_url( 'admin.php?page=tutor_settings&tab_page=ecommerce_payment' ) ) . '">' . esc_html__( 'Open the payment methods of Tutor LMS', 'blokbay-crypto-payment-gateway-for-tutor-lms' ) . '</a></p></div>';
+		echo '<p><a class="button" href="' . esc_url( admin_url( 'admin.php?page=tutor_settings&tab_page=ecommerce_payment' ) ) . '">' . esc_html__( 'Open the payment methods of Tutor LMS', 'blokbay-crypto-payment-gateway-for-tutor-lms' ) . '</a></p>';
+		blokbay_tutor_chat_row();
+		echo '</div>';
 	}
 
 	/**

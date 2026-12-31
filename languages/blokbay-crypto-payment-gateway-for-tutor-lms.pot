@@ -12,12 +12,214 @@ msgstr ""
 "X-Domain: blokbay-crypto-payment-gateway-for-tutor-lms\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
-#: blokbay-crypto-payment-gateway-for-tutor-lms.php:40
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:52 includes/class-blokbay-tutor-chat.php:429 includes/class-blokbay-tutor-chat.php:499
+msgid "Chat button"
+msgstr ""
+
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:52
+msgid "Give your customers a private way to write to you. It is optional and off until you turn it on."
+msgstr ""
+
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:52
+msgid "Set up the chat button"
+msgstr ""
+
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:63
 msgid "Settings"
 msgstr ""
 
-#: blokbay-crypto-payment-gateway-for-tutor-lms.php:41 includes/class-blokbay-tutor-connect.php:652
+#: blokbay-crypto-payment-gateway-for-tutor-lms.php:64 includes/class-blokbay-tutor-connect.php:652
 msgid "Connect with Blokbay"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:136
+msgid "Message us privately"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:229
+msgid "The nickname is too short: at least 5 characters."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:231
+msgid "The nickname is too long: at most 32 characters."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:233
+msgid "The nickname must start with a letter."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:235
+msgid "The nickname cannot contain a double underscore or end with an underscore."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:237
+msgid "Use only letters a-z, numbers and underscore, or paste your personal link: https://chat.blokbay.com/@yourname"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:332
+msgid "Private chat"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:334 includes/class-blokbay-tutor-chat.php:566
+msgid "You sign in with a crypto wallet"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:360
+msgid "(opens Blokbay Chat in a new tab)"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:375 includes/class-blokbay-tutor-chat.php:403 includes/class-blokbay-tutor-chat.php:465
+msgid "Blokbay Chat"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:404
+msgid "Our site has a button that opens a private chat with us on Blokbay Chat (chat.blokbay.com), a separate service with its own terms. The button is a plain link: it sets no cookies and sends nothing to Blokbay Chat until you follow it."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:448
+msgid "Nickname not saved."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:466
+msgid "Give your customers a private way to write to you. The button opens an end-to-end encrypted chat with you on Blokbay Chat: only you and your customer can read the messages."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:469
+msgid "The button is not on your site: it appears after you turn it on and save your nickname."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:473
+msgid "Not on Blokbay Chat yet?"
+msgstr ""
+
+#. translators: %s: link to chat.blokbay.com
+#: includes/class-blokbay-tutor-chat.php:479
+#, php-format
+msgid "Open %s in the browser where you have a crypto wallet such as MetaMask."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:484
+msgid "Connect the wallet and sign in. No password, no email, no phone number: your wallet is your account. Signing in sends no transaction and costs nothing."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:485
+msgid "Choose your @nickname with care: each wallet has one, and it cannot be changed later. People who know it can see your wallet address in the chat, so you may prefer a wallet used only for your shop."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:486
+msgid "Come back here, turn the button on, write the nickname below and save."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:488
+msgid "So you do not miss a customer"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:490
+msgid "Turn on notifications in your Blokbay Chat profile, on the device you use most."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:491
+msgid "The first message of each new customer arrives as a request. Accept it in the chat: until you do, you cannot reply."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:500
+msgid "Show the chat button on my site"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:503
+msgid "Your nickname"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:506
+msgid "Your @nickname on Blokbay Chat, or your personal link. Leave it empty to take the button off the site."
+msgstr ""
+
+#. translators: %s: personal link on Blokbay Chat
+#: includes/class-blokbay-tutor-chat.php:512
+#, php-format
+msgid "The button opens %s. We cannot check that a nickname exists: open the link once and make sure it is yours."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:521
+msgid "Button text"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:524
+msgid "A line under it tells customers that they sign in with a crypto wallet, so nobody is surprised."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:528 includes/class-blokbay-tutor-chat.php:629
+msgid "Where to show it"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:532 includes/class-blokbay-tutor-chat.php:537
+msgid "Position"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:540
+msgid "Bottom right corner"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:541
+msgid "Bottom left corner"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:548 includes/class-blokbay-tutor-chat.php:553
+msgid "Color"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:556
+msgid "Dark"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:557
+msgid "Light"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:565
+msgid "Preview"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:573
+msgid "Customers can also send you USDC or USDT in the chat, from their wallet to yours. The chat does not hold the funds. The fee is 1% and is paid by the person who receives: you get 99%. Messages are private; payments are transactions on a public blockchain."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:575
+msgid "What Blokbay Chat stores"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:576
+msgid "Terms of use of Blokbay Chat"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:623
+msgid "On the whole site"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:624
+msgid "Only on the pages I choose below"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:627
+msgid "Only on WooCommerce product pages"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:627
+msgid "Only on WooCommerce product pages (WooCommerce is not active)"
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:630
+msgid "The button never appears on the cart and checkout pages."
+msgstr ""
+
+#: includes/class-blokbay-tutor-chat.php:635
+msgid "Pages"
+msgstr ""
+
+#. translators: %d: page ID
+#: includes/class-blokbay-tutor-chat.php:644
+#, php-format
+msgid "Page %d (no title)"
 msgstr ""
 
 #: includes/class-blokbay-tutor-connect.php:204
@@ -237,39 +439,39 @@ msgstr ""
 msgid "The crypto payment could not be created. Please try again in a moment."
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:123 includes/class-blokbay-tutor-plugin.php:124 includes/class-blokbay-tutor-plugin.php:139
+#: includes/class-blokbay-tutor-plugin.php:139 includes/class-blokbay-tutor-plugin.php:140 includes/class-blokbay-tutor-plugin.php:155
 msgid "Crypto (Blokbay) for Tutor LMS"
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:143
+#: includes/class-blokbay-tutor-plugin.php:159
 msgid "Open the payment methods of Tutor LMS"
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:151
+#: includes/class-blokbay-tutor-plugin.php:169
 msgid "Blokbay Crypto Payment Gateway for Tutor LMS needs Tutor LMS 3.0 or later with its native e-commerce (Monetization: Tutor LMS)."
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:164 includes/class-blokbay-tutor-plugin.php:221
+#: includes/class-blokbay-tutor-plugin.php:182 includes/class-blokbay-tutor-plugin.php:239
 msgid "Crypto (Blokbay)"
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:174
+#: includes/class-blokbay-tutor-plugin.php:192
 msgid "Secret key (sk_live_...)"
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:180
+#: includes/class-blokbay-tutor-plugin.php:198
 msgid "Public key (pk_live_...)"
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:186
+#: includes/class-blokbay-tutor-plugin.php:204
 msgid "Webhook signing secret (whsec_...)"
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:192
+#: includes/class-blokbay-tutor-plugin.php:210
 msgid "Webhook URL (paste it in the Blokbay dashboard)"
 msgstr ""
 
-#: includes/class-blokbay-tutor-plugin.php:389 includes/class-blokbay-tutor-plugin.php:393
+#: includes/class-blokbay-tutor-plugin.php:407 includes/class-blokbay-tutor-plugin.php:411
 msgid "This link is not valid."
 msgstr ""
 

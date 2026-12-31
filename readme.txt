@@ -2,10 +2,10 @@
 Contributors: blokbay
 Tags: crypto payment gateway, tutor lms, sell courses, usdt, bitcoin
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: tutor
-Stable tag: 1.1.1
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -40,6 +40,10 @@ Decentralized Crypto Payment Gateway. Blokbay Crypto Payment Gateway for Tutor L
 3. When the payment is confirmed, Blokbay sends a signed webhook: Tutor LMS marks the order paid and completed, saves the blockchain transaction and enrolls the student.
 4. The student comes back to the order confirmation page. If the webhook is still on its way, the return checks the payment status with the Blokbay API first.
 
+= Optional: a private chat button =
+
+Give your students a private way to write to you: turn on the chat button in Settings > Blokbay Chat, write your @nickname and a button on your site opens an end-to-end encrypted chat with you on [Blokbay Chat](https://chat.blokbay.com/). You and your students sign in with a crypto wallet such as MetaMask: no password, no email, no phone number. The button is off by default, it is a plain link and it never appears on the cart and checkout pages. Your students can also send you USDC or USDT in the chat; the fee is 1% and is paid by the person who receives.
+
 = Security =
 
 * Signed webhooks (HMAC SHA-256, 5 minute tolerance), checked in constant time; a request with a wrong signature, another account or a different amount is refused with HTTP 400.
@@ -68,7 +72,17 @@ What is sent and when:
 * When the student comes back, the plugin asks `https://blokbay.com/api/v1/payments/<payment id>` for the payment status (no student data is sent).
 * Blokbay sends signed webhook requests to your site (`https://your-site/wp-json/tutor/v1/ecommerce-webhook/blokbay`, the webhook address of Tutor LMS) when a payment is paid or expires. The plugin only reads them.
 
+Blokbay Chat (https://chat.blokbay.com), only if you turn on the optional chat button:
+
+* The chat button is off by default. When you turn it on in Settings > Blokbay Chat, the plugin puts on your site a link to `https://chat.blokbay.com/@your-nickname`. Blokbay Chat is a messaging service operated by Blokbay, the author of this plugin.
+* The plugin itself sends no data to Blokbay Chat, neither from your site nor from your dashboard: no remote request, no script, font, image or iframe from outside, no cookie. It cannot check whether a nickname exists.
+* When someone clicks the button, or a link to the chat in the settings page, their browser opens chat.blokbay.com in a new tab, as with any other link. The address contains your nickname and nothing about the visitor, the page or the product, and the button asks the browser not to tell the chat which page the visitor came from. From then on the visitor is using Blokbay Chat, under its own terms.
+* Terms of use of Blokbay Chat: https://chat.blokbay.com/terms
+* What Blokbay Chat stores and for how long: https://chat.blokbay.com/what-we-store
+
 No data is sent to any other service, and the plugin does not collect usage statistics.
+
+Terms and privacy of the Blokbay payments service:
 
 * Terms of service: https://blokbay.com/terms
 * Privacy policy: https://blokbay.com/privacy
@@ -125,6 +139,10 @@ Warning: while test mode is on, real orders on your site can also be marked as p
 
 A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
 
+= Can students write to me in private from my site? =
+
+Yes, if you turn on the chat button. Open [chat.blokbay.com](https://chat.blokbay.com/), sign in with your crypto wallet and choose your @nickname, then go to Settings > Blokbay Chat in WordPress, write the nickname, turn the button on and save. Your students need a crypto wallet such as MetaMask to sign in. Messages are end-to-end encrypted: only you and your student can read them. If you also use the plugin Blokbay Chat Button, the button appears once.
+
 = Where do I get support? =
 
 Use the support forum of this plugin or write to mail@blokbay.com.
@@ -137,6 +155,11 @@ Use the support forum of this plugin or write to mail@blokbay.com.
 4. The order confirmation of Tutor LMS after the payment.
 
 == Changelog ==
+
+= 1.2.0 =
+* New, optional and off by default: a chat button that opens an end-to-end encrypted chat with you on Blokbay Chat. Turn it on in Settings > Blokbay Chat with your @nickname. It is a plain link: no script, no request from your site, never on the cart and checkout pages.
+* No change to how payments work. If you do not turn the button on, nothing changes on your site.
+* Tested with WordPress 7.2.
 
 = 1.1.1 =
 * Privacy: opening the settings page no longer contacts Blokbay. The connection check runs only when you press "Check connection" (new button in the Status panel), "Connect with Blokbay" or "Activate".
@@ -154,6 +177,9 @@ Use the support forum of this plugin or write to mail@blokbay.com.
 * First release: crypto payment gateway for the native e-commerce of Tutor LMS, signed webhooks through the webhook address of Tutor LMS, status check on return, 1% fee recorded on each order, translations in 15 languages.
 
 == Upgrade Notice ==
+
+= 1.2.0 =
+New optional chat button, off by default. Payments and your saved settings do not change.
 
 = 1.1.1 =
 The settings page makes no request to Blokbay until you press a button. Translations now come from translate.wordpress.org.
